@@ -1,6 +1,6 @@
 # oDar (@Kalgukso) portfolio
 
-16 individually ranked game cards plus one combined panel covering 18 additional games. Headline totals include all 34 distinct Roblox experiences. Missing game data shows unavailable totals instead of misleading partial sums.
+17 individually ranked game cards plus one combined panel covering 21 additional games. Headline totals include all 38 distinct Roblox experiences. Missing game data shows unavailable totals instead of misleading partial sums.
 
 ## Vercel
 Framework: Other. Build command: empty. Output directory: public. Node.js: 22.x.
