@@ -1,24 +1,66 @@
 const games=[{"url":"https://www.roblox.com/games/107778070777162/Steal-An-Egg","key":"steal-an-egg","name":"Steal An Egg","placeId":"107778070777162","universeId":10563114921,"image":"assets/steal-an-egg.png","banner":"assets/steal-an-egg-banner.png"},{"url":"https://www.roblox.com/games/118805555015549/1-Loot-To-Forge","key":"1-loot-to-forge","name":"1 Loot To Forge","placeId":"118805555015549","universeId":10684750879,"image":"assets/1-loot-to-forge.png","banner":"assets/1-loot-to-forge-banner.png"},{"url":"https://www.roblox.com/games/124311897657957/Break-a-Lucky-Block","key":"break-a-lucky-block","name":"Break a Lucky Block","placeId":"124311897657957","universeId":9344307274,"image":"assets/break-a-lucky-block.png","banner":"assets/break-a-lucky-block-banner.png"},{"url":"https://www.roblox.com/games/139299356663913/Jump-for-Brainrots","key":"jump-for-brainrots","name":"Jump for Brainrots","placeId":"139299356663913","universeId":9570888371,"image":"assets/jump-for-brainrots.png","banner":"assets/jump-for-brainrots-banner.png"},{"url":"https://www.roblox.com/games/116605585218149/GO-FISHING","key":"go-fishing","name":"GO FISHING","placeId":"116605585218149","universeId":6764180126,"image":"assets/go-fishing.png","banner":"assets/go-fishing-banner.png"},{"url":"https://www.roblox.com/games/94725155944518/Skinwalkers","key":"skinwalkers","name":"Skinwalkers","placeId":"94725155944518","universeId":7355857660,"image":"assets/skinwalkers.png","banner":"assets/skinwalkers-banner.png"},{"url":"https://www.roblox.com/games/14835828495/Dudes-Battlegrounds","key":"dudes-battlegrounds","name":"Dudes Battlegrounds","placeId":"14835828495","universeId":5112244393,"image":"assets/dudes-battlegrounds.png","banner":"assets/dudes-battlegrounds-banner.png"},{"url":"https://www.roblox.com/games/106772177198260/Reel-a-Brainrot","key":"reel-a-brainrot","name":"Reel a Brainrot","placeId":"106772177198260","universeId":9695620503,"image":"assets/reel-a-brainrot.png","banner":"assets/reel-a-brainrot-banner.png","additional":true},{"url":"https://www.roblox.com/games/117090463954607/Own-A-Market","key":"own-a-market","name":"Own A Market","placeId":"117090463954607","universeId":9570974642,"image":"assets/own-a-market.png","banner":"assets/own-a-market-banner.png","additional":true},{"url":"https://www.roblox.com/games/78724049937437/Paint-And-SEEK","key":"paint-and-seek","name":"Paint And SEEK","placeId":"78724049937437","universeId":9977954973,"image":"assets/paint-and-seek.png","banner":"assets/paint-and-seek-banner.png"},{"url":"https://www.roblox.com/games/105031185134358/Defend-ur-base-with-anime","key":"defend-ur-base-with-anime","name":"Defend ur base with anime","placeId":"105031185134358","universeId":10111742174,"image":"assets/defend-ur-base-with-anime.png","banner":"assets/defend-ur-base-with-anime-banner.png","additional":true},{"url":"https://www.roblox.com/games/107646426076756/Build-A-Ring-Farm","key":"build-a-ring-farm","name":"Build A Ring Farm","placeId":"107646426076756","universeId":10039338037,"image":"assets/build-a-ring-farm.png","banner":"assets/build-a-ring-farm-banner.png"},{"url":"https://www.roblox.com/games/70906625936847/Gym-Star-Simulator","key":"gym-star-simulator","name":"Gym Star Simulator","placeId":"70906625936847","universeId":6443367640,"image":"assets/gym-star-simulator.png","banner":"assets/gym-star-simulator-banner.png"},{"url":"https://www.roblox.com/games/119958473240233/DONT-SPLASH","key":"dont-splash","name":"DON'T SPLASH","placeId":"119958473240233","universeId":10771421858,"image":"assets/dont-splash.png","banner":"assets/dont-splash-banner.png"},{"url":"https://www.roblox.com/games/105011592530400/Build-and-Kill-Zombies","key":"build-and-kill-zombies","name":"Build and Kill Zombies","placeId":"105011592530400","universeId":10741654282,"image":"assets/build-and-kill-zombies.png","banner":"assets/build-and-kill-zombies-banner.png"},{"url":"https://www.roblox.com/games/74641726785011/Grow-a-Plant","key":"grow-a-plant","name":"Grow a Plant","placeId":"74641726785011","universeId":10768292556,"image":"assets/grow-a-plant.png","banner":"assets/grow-a-plant-banner.png"},{"placeId":"116495829188952","name":"Dead Rails","universeId":7018190066,"key":"additional-116495829188952","url":"https://www.roblox.com/games/116495829188952","additional":true},{"placeId":"109588872144583","name":"Tribe Survival","universeId":6938955762,"key":"additional-109588872144583","url":"https://www.roblox.com/games/109588872144583","additional":true},{"placeId":"71133729193729","name":"Escape Mad Beasts For Animals","universeId":9630427308,"key":"additional-71133729193729","url":"https://www.roblox.com/games/71133729193729","additional":true},{"placeId":"118334523337664","name":"Piggies","universeId":9297444147,"key":"additional-118334523337664","url":"https://www.roblox.com/games/118334523337664","additional":true},{"placeId":"140063367098641","name":"Catch a Brainrot","universeId":10204207151,"key":"additional-140063367098641","url":"https://www.roblox.com/games/140063367098641","additional":true},{"placeId":"75034791252172","name":"Parkour For Brainrots","universeId":9871986464,"key":"additional-75034791252172","url":"https://www.roblox.com/games/75034791252172","additional":true},{"placeId":"118614517739521","name":"Blind Shot","universeId":9277195104,"key":"additional-118614517739521","url":"https://www.roblox.com/games/118614517739521","additional":true},{"placeId":"131623223084840","name":"Escape Tsunami For Brainrots","universeId":9363735110,"key":"additional-131623223084840","url":"https://www.roblox.com/games/131623223084840","additional":true},{"placeId":"17487086188","name":"void fishing","universeId":5985126622,"key":"additional-17487086188","url":"https://www.roblox.com/games/17487086188","additional":true},{"placeId":"101949297449238","name":"Build An Island","universeId":7541395924,"key":"additional-101949297449238","url":"https://www.roblox.com/games/101949297449238","additional":true},{"placeId":"76455837887178","name":"Dig it","universeId":6705549208,"key":"additional-76455837887178","url":"https://www.roblox.com/games/76455837887178","additional":true},{"placeId":"102679481592229","name":"Silent Strike","universeId":9411171568,"key":"additional-102679481592229","url":"https://www.roblox.com/games/102679481592229","additional":true},{"placeId":"120021381092111","name":"Ants Empire","universeId":8882935108,"key":"additional-120021381092111","url":"https://www.roblox.com/games/120021381092111","additional":true},{"placeId":"103510455221561","name":"Care For Cats","universeId":9185446502,"key":"additional-103510455221561","url":"https://www.roblox.com/games/103510455221561","additional":true},{"placeId":"133356782383463","name":"Escape a Garden","universeId":9926075798,"key":"additional-133356782383463","url":"https://www.roblox.com/games/133356782383463","additional":true},{"placeId":"81535567274521","name":"Bee Garden","universeId":8220767002,"key":"additional-81535567274521","url":"https://www.roblox.com/games/81535567274521","additional":true},{"placeId":"102054284786904","name":"Secure the Airport","universeId":9912025777,"key":"additional-102054284786904","url":"https://www.roblox.com/games/102054284786904","additional":true},{"placeId":"80815196604658","name":"Punch Wall for Brainrots","universeId":9778134019,"key":"additional-80815196604658","url":"https://www.roblox.com/games/80815196604658","additional":true},{"url":"https://www.roblox.com/games/120219252362013/Throw-Food-For-Animals","key":"throw-food-for-animals","name":"Throw Food For Animals","placeId":"120219252362013","universeId":10766972131,"banner":"assets/throw-food-for-animals-banner.png"},{"placeId":"89537559330901","name":"Raise The Biggest Family","key":"raise-the-biggest-family","url":"https://www.roblox.com/games/89537559330901/raise-the-biggest-family","universeId":10770699460,"banner":"assets/raise-the-biggest-family-banner.png"},{"placeId":"129081220403721","name":"Throw a Seed","key":"throw-a-seed","url":"https://www.roblox.com/games/129081220403721/throw-a-seed","universeId":10775182046,"banner":"assets/throw-a-seed-banner.png"},{"placeId":"106931373443671","name":"Ragdoll Soccer","key":"ragdoll-soccer","url":"https://www.roblox.com/games/106931373443671/ragdoll-soccer","universeId":10770730129,"banner":"assets/ragdoll-soccer-banner.png"}];
+
 export { games };
 let snapshot;
-async function json(url) {
-  const r = await fetch(url, {signal: AbortSignal.timeout(15000)});
-  if (!r.ok) throw new Error(`Roblox returned ${r.status}`);
+async function json(url, timeout=15000) {
+  const r = await fetch(url, {signal: AbortSignal.timeout(timeout)});
+  if (!r.ok) throw new Error('Roblox returned '+r.status);
   return r.json();
+}
+let memberSnapshot;
+async function memberStorage(command){
+  const url=process.env.UPSTASH_REDIS_REST_URL||process.env.KV_REST_API_URL;
+  const token=process.env.UPSTASH_REDIS_REST_TOKEN||process.env.KV_REST_API_TOKEN;
+  if(!url||!token)return undefined;
+  const r=await fetch(url,{method:'POST',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},body:JSON.stringify(command),signal:AbortSignal.timeout(2500)});
+  if(!r.ok)throw new Error('Member cache unavailable');
+  const data=await r.json();if(data.error)throw new Error('Member cache error');return data.result;
+}
+async function groupMembers(ids) {
+  const key='odar:portfolio:group-members:v1:'+ids.slice().sort((a,b)=>a-b).join(',');
+  const valid=state=>state?.key===key&&Number.isFinite(state.fetchedAt)&&state.groups?.length===ids.length&&ids.every(id=>state.groups.some(g=>g.id===id&&Number.isSafeInteger(g.members)&&g.members>=0));
+  let cached=valid(memberSnapshot)?memberSnapshot:null;
+  if(!cached){try{const raw=await memberStorage(['GET',key]);const state=raw?JSON.parse(raw):null;if(valid(state))cached=state;}catch{}}
+  if(cached&&Date.now()-cached.fetchedAt<300000){memberSnapshot=cached;return {...cached,stale:false};}
+  try{const lock=await memberStorage(['SET',key+':lock','1','NX','EX',25]);if(lock===null)return cached?{...cached,stale:true}:{groups:ids.map(id=>({id,members:null})),fetchedAt:null,stale:false};}catch{}
+  const found=new Map();
+  // The portfolio owner's public memberships include group member counts in one response.
+  try{const memberships=await json('https://groups.roblox.com/v1/users/156980044/groups/roles',5000);for(const entry of memberships.data??[]){const g=entry.group;if(ids.includes(g?.id)&&Number.isSafeInteger(g.memberCount)&&g.memberCount>=0)found.set(g.id,{id:g.id,name:g.name,members:g.memberCount});}}catch{}
+  const missing=ids.filter(id=>!found.has(id));const deadline=Date.now()+8000;let next=0;
+  await Promise.all(Array.from({length:Math.min(3,missing.length)},async()=>{
+    while(next<missing.length){const id=missing[next++];try{const remaining=deadline-Date.now();if(remaining<=0)throw new Error('Group lookup deadline');const g=await json('https://groups.roblox.com/v1/groups/'+id,Math.min(3500,remaining));if(g.id!==id||!Number.isSafeInteger(g.memberCount)||g.memberCount<0)throw new Error('Invalid group count');found.set(id,{id,name:g.name,members:g.memberCount});}catch{}}
+  }));
+  const groups=ids.map(id=>found.get(id)||{id,members:null});
+  if(groups.every(g=>g.members!==null)){
+    memberSnapshot={key,groups,fetchedAt:Date.now()};
+    try{await memberStorage(['SET',key,JSON.stringify(memberSnapshot),'EX',86400]);}catch{}
+    return {...memberSnapshot,stale:false};
+  }
+  return cached?{...cached,stale:true}:{groups,fetchedAt:null,stale:false};
 }
 export async function stats() {
   if (snapshot && Date.now() - snapshot.fetchedAt < 60000) return snapshot;
   const response = await json('https://games.roblox.com/v1/games?universeIds=' + games.map(g=>g.universeId).join(','));
+  const liveById=new Map(response.data.map(g=>[g.id,g]));
+  const groupIds=[...new Set(games.map(g=>liveById.get(g.universeId)?.creator).filter(c=>c?.type==='Group').map(c=>c.id))];
+  const membership=await groupMembers(groupIds);
+  const groups=membership.groups;
+  const groupById=new Map(groups.map(g=>[g.id,g]));
   const rows = games.map(g=>{
-    const live = response.data.find(r=>r.id===g.universeId);
-    return {...g,playing:live?.playing ?? null,visits:live?.visits ?? null,favorites:live?.favoritedCount ?? null};
+    const live=liveById.get(g.universeId),creator=live?.creator;
+    const group=creator?.type==='Group'?groupById.get(creator.id):null;
+    return {...g,playing:live?.playing??null,visits:live?.visits??null,favorites:live?.favoritedCount??null,ownerType:creator?.type??null,groupId:group?.id??null,groupName:group?.name??null,members:group?.members??null};
   });
-  function sum(list){const complete=list.every(g=>g.playing!==null&&g.visits!==null);return {playing:complete?list.reduce((n,g)=>n+g.playing,0):null,visits:complete?list.reduce((n,g)=>n+g.visits,0):null,favorites:list.every(g=>Number.isFinite(g.favorites))?list.reduce((n,g)=>n+g.favorites,0):null,count:list.length,complete};}
+  function sum(list){
+    const complete=list.every(g=>g.playing!==null&&g.visits!==null);
+    const attached=[...new Set(list.filter(g=>g.ownerType==='Group').map(g=>g.groupId))].map(id=>groupById.get(id));
+    const membersComplete=list.every(g=>g.ownerType==='Group'||g.ownerType==='User')&&attached.every(g=>Number.isSafeInteger(g?.members));
+    return {playing:complete?list.reduce((n,g)=>n+g.playing,0):null,visits:complete?list.reduce((n,g)=>n+g.visits,0):null,favorites:list.every(g=>Number.isFinite(g.favorites))?list.reduce((n,g)=>n+g.favorites,0):null,count:list.length,complete,members:membersComplete?attached.reduce((n,g)=>n+g.members,0):null,membersComplete,groupCount:attached.length};
+  }
   const totals=sum(rows),additional=sum(rows.filter(g=>g.additional));
-  snapshot={fetchedAt:Date.now(),games:rows,complete:totals.complete,totals,additional};
+  snapshot={fetchedAt:Date.now(),games:rows,groups,complete:totals.complete,membersComplete:totals.membersComplete,membersUpdatedAt:membership.fetchedAt,membersStale:membership.stale,totals,additional};
   return snapshot;
 }
-
 export default async function handler(req,res){
  if(req.method!=='GET'){res.setHeader('Allow','GET');return res.status(405).json({error:'Method not allowed'});}
  try {const data=await stats();res.setHeader('Cache-Control','public, s-maxage=60, stale-while-revalidate=120');return res.status(200).json(data);}
