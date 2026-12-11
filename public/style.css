@@ -139,5 +139,3 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;paddin
 
 /* Size totals to the card's usable width, including long player counts. */
 .tile{container-type:inline-size}.tile b{font-size:clamp(30px,3.6vw,50px);font-size:clamp(30px,20cqw,54px);white-space:nowrap;letter-spacing:-.035em}
-
-.platform-share{margin-top:20px;border:1px solid #b6d7f3;border-radius:24px;padding:30px;display:flex;justify-content:space-between;align-items:center;gap:28px;background:linear-gradient(120deg,#d9edfc,#f8fcff);color:#11243c}.platform-share .share-eyebrow{font-size:12px;font-weight:800;letter-spacing:.12em;margin:0 0 8px;color:#315e91}.platform-share strong{font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(42px,6vw,64px);line-height:1.05;letter-spacing:-.04em}.platform-share p{margin:8px 0;color:#355b83}.share-detail b{color:#132c4b}.share-detail small{display:block;margin-top:14px;color:#45658a;line-height:1.6}.share-detail a{display:inline-block;font-size:12px;margin-top:5px;color:#2464ab}@media(max-width:640px){.platform-share{padding:24px;align-items:flex-start;flex-direction:column;gap:14px}.platform-share strong{font-size:48px}}
