@@ -4,13 +4,22 @@ search.addEventListener('input',()=>{let count=0;const query=search.value.trim()
 const compact=new Intl.NumberFormat('en-US',{notation:'compact',maximumFractionDigits:1}),full=new Intl.NumberFormat('en-US');
 const badge=document.querySelector('.badge'),note=document.querySelector('.data-note'),refresh=document.querySelector('.refresh-stats');let busy=false,lastSuccess;
 function value(el,n){el.textContent=n==null?'Unavailable':(el.dataset.total==='playing'||el.dataset.stat==='playing'||el.dataset.more==='playing'?full:compact).format(n);el.title=n==null?'Temporarily unavailable':full.format(n);}
-async function updateStats(){if(busy)return;busy=true;refresh.disabled=true;badge.textContent='UPDATING';try{const r=await fetch('/api/stats',{cache:'no-store'});if(!r.ok)throw Error();const data=await r.json();document.querySelectorAll('[data-total]').forEach(el=>value(el,data.totals[el.dataset.total]));for(const g of data.games){const c=cards.find(c=>c.dataset.name===g.name.toLowerCase());if(c)c.querySelectorAll('[data-stat]').forEach(el=>value(el,g[el.dataset.stat]));}const grid=document.querySelector('.game-grid');
+function clearPlatform(){document.querySelector('#platform-percent').textContent='—';document.querySelector('#platform-playing').textContent='Unavailable';document.querySelector('#platform-portfolio').textContent='—';document.querySelector('#platform-note').textContent='Comparison temporarily unavailable.';}
+async function updatePlatform(portfolio){
+ try{const r=await fetch('/api/platform',{cache:'no-store'});if(!r.ok)throw Error();const p=await r.json();
+ if(!Number.isSafeInteger(portfolio)||portfolio<0||!Number.isSafeInteger(p.playing)||p.playing<=0||!Number.isFinite(p.sampledAt)||Date.now()-p.sampledAt>5400000||p.sampledAt>Date.now()||portfolio>p.playing)throw Error();
+ document.querySelector('#platform-percent').textContent=(portfolio/p.playing*100).toFixed(2)+'%';
+ document.querySelector('#platform-portfolio').textContent=full.format(portfolio);document.querySelector('#platform-playing').textContent=full.format(p.playing);
+ document.querySelector('#platform-note').textContent='Estimate · platform sample '+new Date(p.sampledAt).toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})+' · 30-minute samples';
+ }catch{clearPlatform();}
+}
+async function updateStats(){if(busy)return;busy=true;refresh.disabled=true;badge.textContent='UPDATING';try{const r=await fetch('/api/stats',{cache:'no-store'});if(!r.ok)throw Error();const data=await r.json();updatePlatform(data.totals.playing);document.querySelectorAll('[data-total]').forEach(el=>value(el,data.totals[el.dataset.total]));for(const g of data.games){const c=cards.find(c=>c.dataset.name===g.name.toLowerCase());if(c)c.querySelectorAll('[data-stat]').forEach(el=>value(el,g[el.dataset.stat]));}const grid=document.querySelector('.game-grid');
 const counts=new Map(data.games.map(g=>[g.name.toLowerCase(),g.playing]));
 cards.sort((a,b)=>{const av=counts.get(a.dataset.name),bv=counts.get(b.dataset.name);return (bv??-1)-(av??-1)||a.dataset.name.localeCompare(b.dataset.name);});
 for(const card of cards)grid.append(card);
 grid.append(morePanel);
 morePanel.querySelectorAll('[data-more]').forEach(el=>value(el,data.additional?.[el.dataset.more]));
-lastSuccess=data.fetchedAt;badge.textContent=data.complete&&data.membersComplete&&!data.membersStale?'LIVE':'PARTIAL';note.textContent=`Updated ${new Date(lastSuccess).toLocaleTimeString()}. Auto-refreshes every minute.${data.membersComplete?'':' Group member counts are temporarily unavailable.'}`;}catch{badge.textContent=lastSuccess?'STALE':'OFFLINE';note.textContent=lastSuccess?`Last updated ${new Date(lastSuccess).toLocaleTimeString()}. Retrying automatically.`:'Roblox is temporarily unavailable. Retrying automatically.';}finally{busy=false;refresh.disabled=false;}}
+lastSuccess=data.fetchedAt;badge.textContent=data.complete&&data.membersComplete&&!data.membersStale?'LIVE':'PARTIAL';note.textContent=`Updated ${new Date(lastSuccess).toLocaleTimeString()}. Auto-refreshes every minute.${data.membersComplete?'':' Group member counts are temporarily unavailable.'}`;}catch{clearPlatform();badge.textContent=lastSuccess?'STALE':'OFFLINE';note.textContent=lastSuccess?`Last updated ${new Date(lastSuccess).toLocaleTimeString()}. Retrying automatically.`:'Roblox is temporarily unavailable. Retrying automatically.';}finally{busy=false;refresh.disabled=false;}}
 refresh.addEventListener('click',updateStats);updateStats();setInterval(()=>{if(!document.hidden)updateStats();},60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)updateStats();});
 
 
